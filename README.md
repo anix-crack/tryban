@@ -39,15 +39,31 @@ Works behind a CDN (content inspection, bot mitigation, intel) or directly expos
 Run without `--gercek-uygula` first (detection-only) to tune false positives, then enable blocking.
 Full flags: `python3 tryban.py --proxy-modu --yardim`
 
-## Rule book
+## Editions
 
-The core **engine** is open source (AGPL-3.0). The advanced **rule book** — full signature set, exploit path lists, and tuned rules — is **not public**. Contact me to obtain it: **t.me/webilah**
+The **engine and every feature above are 100% open source** (AGPL-3.0). What differs between editions is the **rule book** — the detection content.
+
+| | Free (AGPL-3.0) | Pro / Commercial |
+|---|---|---|
+| Full engine & all features above | ✓ | ✓ |
+| Base signatures (SQLi, XSS, RCE, LFI, Log4Shell, XXE, sensitive-file) | ✓ | ✓ |
+| Common bad-path list (~400) | ✓ | ✓ |
+| Advanced signatures (NoSQL, SSRF, XPath, SSTI, deserialization, webshell content/behavior, LDAP, prototype pollution, CRLF, extended RCE) | — | ✓ |
+| Full exploit-path list (5,000+) | — | ✓ |
+| Tuned rules & ongoing rule-book updates | — | ✓ |
+| Priority support | — | ✓ |
+| License | AGPL-3.0 | Commercial (no AGPL obligation) |
+
+**Free** ships the complete engine and a base rule set — enough to protect a typical site. It does **not** include the advanced signature categories, the full 5,000-path exploit list, rule-book updates, support, or a commercial license.
+
+**Pro** unlocks the full rule book (loaded via `--kural-dosyasi` and `--kotu-yol-dosyasi`), ongoing updates, and support under a commercial license.
+Contact: https://t.me/webilah
 
 ## Licensing
 
 Dual-licensed:
 
 - **AGPL-3.0** — free to use/modify/distribute; derivatives and network services must also be AGPL.
-- **Commercial license** — for organizations that want tryban without AGPL obligations, with support. Contact: **t.me/webilah**
+- **Commercial license** — for organizations that want tryban without AGPL obligations, with the full rule book and support. Contact: https://t.me/webilah
 
 © 2026 anix-crack — all rights reserved for the rule book and commercial licensing.
